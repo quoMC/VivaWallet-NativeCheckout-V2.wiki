@@ -1,12 +1,12 @@
 # Welcome to the VivaWallet-NativeCheckout-V2 wiki!
 
- Native Checkout v2.0 from Viva Payments, allows merchants to accept payments natively on their ecommerce store. The card details are harvested natively on your site and are send to Viva Payments directly - without touching your server! SCA, PSD2 and 3D-Secure compatible.
+Native Checkout v2.0 from Viva Payments, allows merchants to accept payments natively on their ecommerce store. The card details are harvested natively on your site and are send to Viva Payments directly - without touching your server! SCA, PSD2 and 3D-Secure compatible.
 
- Features:
-   • The payment begins and ends at your website. No redirects.
-   • Supports 3D-Secure, SCA (PSD2 compliant)
-   • PCI-DSS compliant
-   • Plug-n-Play
+Features:
+* The payment begins and ends at your website. No redirects.
+* Supports 3D-Secure, SCA (PSD2 compliant)
+* PCI-DSS compliant
+* Plug-n-Play
 
 › You will need your API v.2.0 credentials!
 › WooCommerce Only
